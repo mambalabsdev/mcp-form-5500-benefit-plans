@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-form-5500-benefit-plans": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-form-5500-benefit-plans"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
