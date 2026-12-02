@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-form-5500-benefit-plans",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Form 5500 Employee Benefit Plans. DOL 401(k) and health plan filings by employer, EIN, or state, with insurers, brokers, and service providers. Runs on Apify.",
   "type": "module",
   "bin": {
