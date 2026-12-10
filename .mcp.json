@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-form-5500-benefit-plans"
+        "@mambalabsdev/mcp-form-5500-benefit-plans@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
