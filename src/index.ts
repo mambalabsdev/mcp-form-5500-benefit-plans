@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Find Form 5500 benefit plan filings",
     description:
-      "Give employer names, EINs, or two letter states, and plan years from 2019. Returns one row per matching Form 5500 benefit plan filing from the U.S. Department of Labor datasets: plan name and kind, participants, assets and contributions, insurers, broker names and commissions, service providers and their pay, and a link to the filing PDF. Pay per event on Apify: 0.005 USD per filing and 0.03 USD per plan year read (0.08 USD more per year for small plans).",
+      "Give employer names, EINs, or two letter states, and plan years from 2019. Returns one row per matching Form 5500 benefit plan filing from the U.S. Department of Labor datasets: plan name and kind, participants, assets and contributions, insurers, broker names and commissions, service providers and their pay, net assets per participant (assets_per_participant), the broker commission rate as a percent of premiums (broker_commission_rate_pct), and a link to the filing PDF. Pay per event on Apify: 0.005 USD per filing and 0.03 USD per plan year read (0.08 USD more per year for small plans).",
     annotations: {
       title: "Find Form 5500 benefit plan filings",
       readOnlyHint: true,

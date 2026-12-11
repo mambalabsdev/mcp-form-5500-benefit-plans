@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Form 5500 Employee Benefit Plans actor on Apify
 
 ## What it does
 
-Give employer names, EINs, or states and the plan years you want. The actor downloads the U.S. Department of Labor Form 5500 datasets for each year, keeps the filings that match, and joins the insurers, brokers, service providers, and assets from the schedule files. It returns one row per plan filing, largest plans first.
+Give employer names, EINs, or states and the plan years you want. The actor downloads the U.S. Department of Labor Form 5500 datasets for each year, keeps the filings that match, and joins the insurers, brokers, service providers, and assets from the schedule files. It returns one row per plan filing, largest plans first, with two computed ratios: net assets per participant and the broker commission rate as a percent of premiums.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
