@@ -1,7 +1,7 @@
 {
   "name": "mamba-form-5500-benefit-plans",
   "displayName": "Form 5500 Employee Benefit Plans",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Form 5500 Employee Benefit Plans. DOL 401(k) and health plan filings by employer, EIN, or state, with insurers, brokers, and service providers. Runs on Apify.",
   "author": {
     "name": "Mamba Labs",
@@ -40,7 +40,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-form-5500-benefit-plans@1.0.3"
+        "@mambalabsdev/mcp-form-5500-benefit-plans@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
